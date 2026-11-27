@@ -21,7 +21,7 @@
     },
     {
       "id": "multimodal",
-      "title": "Sensing-aided beam management",
+      "title": "Multi-modal sensing-aided beam management",
       "figure": "fusion",
       "summary": "Camera, LiDAR, radar and GPS data can point to the best mmWave beam before the channel is measured. My work decides which sensor to use and when, under sensing and compute budgets, and is evaluated on the real-world DeepSense 6G dataset with Prof. Ahmed Alkhateeb's group at Arizona State University.",
       "points": [

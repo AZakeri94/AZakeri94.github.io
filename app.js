@@ -41,7 +41,7 @@ if (photo) {
 
 /* ---------- Topic labels and small technical drawings ---------- */
 const TOPICS = [
-  ["all", "All topics"], ["isac", "ISAC and Wi-Fi sensing"], ["multimodal", "Sensing-aided beam management"],
+  ["all", "All topics"], ["isac", "ISAC and Wi-Fi sensing"], ["multimodal", "Multi-modal beam management"],
   ["learning", "Efficient learning and beamforming"], ["aoi", "Information freshness"], ["networks", "RRM and networks"]
 ];
 const TYPES = [["all", "All types"], ["journal", "Journal"], ["conference", "Conference"], ["review", "Under review"], ["preprint", "Preprint"], ["thesis", "Thesis"]];
