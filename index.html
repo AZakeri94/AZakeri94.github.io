@@ -1,946 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abolfazl Zakeri | Postdoctoral Researcher, University of Oulu</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abolfazl Zakeri</title>
+<meta name="description" content="Abolfazl Zakeri, postdoctoral researcher at CWC, University of Oulu: 6G and Wi-Fi sensing, ISAC, multimodal beam management and efficient learning for wireless.">
+<meta name="author" content="Abolfazl Zakeri">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #0d0f14;
-    --surface: #13161e;
-    --surface2: #1a1e29;
-    --border: #232737;
-    --accent: #4fc3f7;
-    --accent2: #81d4fa;
-    --accent-dim: rgba(79,195,247,0.12);
-    --text: #e8eaf0;
-    --text-muted: #7a8099;
-    --text-dim: #4a5068;
-    --gold: #f0c040;
-    --gold-dim: rgba(240,192,64,0.15);
-    --green: #4caf89;
-    --radius: 6px;
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-
-  html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'IBM Plex Sans', sans-serif;
-    font-size: 15px;
-    line-height: 1.7;
-    min-height: 100vh;
-  }
-
-  /* ── NAV ── */
-  nav {
-    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-    background: rgba(13,15,20,0.92);
-    backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: space-between;
-    padding: 0 40px; height: 56px;
-  }
-  .nav-brand {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 13px; font-weight: 500;
-    color: var(--accent); letter-spacing: 0.04em;
-  }
-  .nav-links { display: flex; gap: 28px; }
-  .nav-links a {
-    color: var(--text-muted); text-decoration: none;
-    font-size: 13px; font-weight: 400; letter-spacing: 0.02em;
-    transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--text); }
-
-  /* ── LAYOUT ── */
-  main { max-width: 920px; margin: 0 auto; padding: 100px 32px 80px; }
-
-  section { margin-bottom: 72px; }
-
-  /* ── HERO ── */
-  .hero {
-    display: grid; grid-template-columns: 1fr auto;
-    gap: 32px; align-items: start;
-    padding-bottom: 56px;
-    border-bottom: 1px solid var(--border);
-    margin-bottom: 72px;
-  }
-  .hero-name {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 6vw, 58px);
-    font-weight: 400; line-height: 1.1;
-    color: var(--text);
-    letter-spacing: -0.01em;
-    margin-bottom: 6px;
-  }
-  .hero-title {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 12px; color: var(--accent);
-    letter-spacing: 0.1em; text-transform: uppercase;
-    margin-bottom: 16px;
-  }
-  .hero-bio {
-    color: var(--text-muted); font-size: 15px; max-width: 600px;
-    line-height: 1.75; margin-bottom: 24px;
-  }
-  .hero-links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .hero-link {
-    display: inline-flex; align-items: center; gap: 7px;
-    padding: 7px 14px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    color: var(--text-muted); text-decoration: none;
-    font-family: 'IBM Plex Mono', monospace; font-size: 12px;
-    transition: all 0.2s;
-  }
-  .hero-link:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
-  .hero-link svg { width: 14px; height: 14px; flex-shrink: 0; }
-
-  .hero-stats { display: flex; flex-direction: column; gap: 12px; }
-  .stat-box {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 16px 20px; text-align: center; min-width: 120px;
-  }
-  .stat-number {
-    font-family: 'Playfair Display', serif;
-    font-size: 28px; font-weight: 600;
-    color: var(--accent); line-height: 1;
-    margin-bottom: 4px;
-  }
-  .stat-label {
-    font-size: 11px; color: var(--text-dim);
-    text-transform: uppercase; letter-spacing: 0.08em;
-  }
-
-  /* ── SECTION HEADERS ── */
-  .section-header {
-    display: flex; align-items: center; gap: 14px;
-    margin-bottom: 28px;
-  }
-  .section-tag {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--accent);
-    letter-spacing: 0.12em; text-transform: uppercase;
-  }
-  .section-line { flex: 1; height: 1px; background: var(--border); }
-
-  /* ── NEWS ── */
-  .news-list { display: flex; flex-direction: column; gap: 12px; }
-  .news-item {
-    display: grid; grid-template-columns: 100px 1fr;
-    gap: 16px; align-items: baseline;
-    padding: 14px 18px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    border-left: 2px solid var(--accent);
-    transition: border-color 0.2s;
-  }
-  .news-item:hover { border-left-color: var(--accent2); }
-  .news-date {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--text-dim);
-  }
-  .news-text { font-size: 14px; color: var(--text-muted); }
-  .news-text strong { color: var(--text); font-weight: 500; }
-  .news-text a { color: var(--accent); text-decoration: none; }
-  .news-text a:hover { text-decoration: underline; }
-
-  /* ── RESEARCH INTERESTS ── */
-  .interests-grid { display: flex; flex-wrap: wrap; gap: 10px; }
-  .interest-tag {
-    padding: 7px 14px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    font-size: 13px; color: var(--text-muted);
-    transition: all 0.2s;
-  }
-  .interest-tag:hover { border-color: var(--accent); color: var(--accent); }
-  .interest-tag.primary { border-color: rgba(79,195,247,0.4); color: var(--accent); background: var(--accent-dim); }
-
-  /* ── PUBLICATIONS ── */
-  .pub-filter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
-  .filter-btn {
-    padding: 5px 14px;
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 20px;
-    color: var(--text-muted); font-size: 12px;
-    cursor: pointer; transition: all 0.2s;
-    font-family: 'IBM Plex Sans', sans-serif;
-  }
-  .filter-btn:hover, .filter-btn.active { border-color: var(--accent); color: var(--accent); background: var(--accent-dim); }
-
-  .pub-group-label {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--text-dim);
-    text-transform: uppercase; letter-spacing: 0.1em;
-    margin: 24px 0 12px; padding-bottom: 8px;
-    border-bottom: 1px solid var(--border);
-  }
-
-  .pub-list { display: flex; flex-direction: column; gap: 10px; }
-  .pub-item {
-    padding: 16px 20px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    transition: all 0.18s;
-    position: relative;
-  }
-  .pub-item:hover { border-color: var(--border); background: var(--surface2); }
-  .pub-item.highlight { border-left: 2px solid var(--gold); }
-  .pub-item.accepted { border-left: 2px solid var(--green); }
-
-  .pub-id {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 10px; color: var(--text-dim);
-    margin-bottom: 4px;
-  }
-  .pub-title {
-    font-size: 14px; color: var(--text);
-    font-weight: 500; line-height: 1.5;
-    margin-bottom: 5px;
-  }
-  .pub-authors { font-size: 13px; color: var(--text-muted); margin-bottom: 5px; }
-  .pub-authors strong { color: var(--accent); font-weight: 500; }
-  .pub-venue { font-size: 12px; color: var(--text-dim); font-style: italic; margin-bottom: 8px; }
-  .pub-links { display: flex; flex-wrap: wrap; gap: 8px; }
-  .pub-link {
-    display: inline-flex; align-items: center; gap: 5px;
-    padding: 3px 10px;
-    background: transparent; border: 1px solid var(--border);
-    border-radius: 4px;
-    color: var(--text-dim); text-decoration: none;
-    font-size: 11px; font-family: 'IBM Plex Mono', monospace;
-    transition: all 0.15s;
-  }
-  .pub-link:hover { border-color: var(--accent); color: var(--accent); }
-  .pub-badge {
-    display: inline-block; padding: 2px 8px;
-    border-radius: 3px; font-size: 10px;
-    font-family: 'IBM Plex Mono', monospace;
-    font-weight: 500; letter-spacing: 0.04em;
-  }
-  .badge-award { background: var(--gold-dim); color: var(--gold); border: 1px solid rgba(240,192,64,0.3); }
-  .badge-accepted { background: rgba(76,175,137,0.12); color: var(--green); border: 1px solid rgba(76,175,137,0.3); }
-  .badge-review { background: var(--surface2); color: var(--text-dim); border: 1px solid var(--border); }
-  .badge-invited { background: rgba(79,195,247,0.1); color: var(--accent); border: 1px solid rgba(79,195,247,0.3); }
-
-  /* ── EXPERIENCE ── */
-  .timeline { display: flex; flex-direction: column; gap: 2px; }
-  .timeline-item {
-    display: grid; grid-template-columns: 160px 1fr;
-    gap: 0;
-    position: relative;
-  }
-  .timeline-date {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--text-dim);
-    padding-top: 20px; padding-right: 24px;
-    text-align: right;
-  }
-  .timeline-body {
-    padding: 16px 0 16px 24px;
-    border-left: 1px solid var(--border);
-    position: relative;
-  }
-  .timeline-body::before {
-    content: ''; position: absolute;
-    left: -5px; top: 22px;
-    width: 9px; height: 9px;
-    border-radius: 50%;
-    background: var(--bg);
-    border: 2px solid var(--accent);
-  }
-  .timeline-role {
-    font-size: 15px; font-weight: 500; color: var(--text);
-    margin-bottom: 1px;
-  }
-  .timeline-org {
-    font-size: 13px; color: var(--accent);
-    margin-bottom: 8px;
-  }
-  .timeline-desc {
-    font-size: 13px; color: var(--text-muted); line-height: 1.65;
-  }
-  .timeline-desc ul { padding-left: 16px; margin-top: 6px; }
-  .timeline-desc li { margin-bottom: 4px; }
-
-  /* ── SKILLS ── */
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
-  .skill-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    padding: 16px;
-  }
-  .skill-card-title {
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--accent);
-    text-transform: uppercase; letter-spacing: 0.08em;
-    margin-bottom: 10px;
-  }
-  .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .skill-tag {
-    font-size: 12px; color: var(--text-muted);
-    padding: 3px 8px;
-    background: var(--surface2);
-    border: 1px solid var(--border);
-    border-radius: 3px;
-  }
-
-  /* ── AWARDS ── */
-  .awards-list { display: flex; flex-direction: column; gap: 10px; }
-  .award-item {
-    display: flex; align-items: flex-start; gap: 14px;
-    padding: 14px 18px;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-  }
-  .award-icon { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
-  .award-name { font-size: 14px; color: var(--text); font-weight: 500; margin-bottom: 2px; }
-  .award-detail { font-size: 12px; color: var(--text-muted); }
-  .award-year { font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: var(--text-dim); margin-left: auto; flex-shrink: 0; padding-top: 2px; }
-
-  /* ── FOOTER ── */
-  footer {
-    border-top: 1px solid var(--border);
-    padding: 32px 0;
-    text-align: center;
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px; color: var(--text-dim);
-    letter-spacing: 0.05em;
-    max-width: 920px; margin: 0 auto;
-  }
-
-  /* ── RESPONSIVE ── */
-  @media (max-width: 640px) {
-    nav { padding: 0 20px; }
-    .nav-links { gap: 16px; }
-    main { padding: 80px 20px 60px; }
-    .hero { grid-template-columns: 1fr; }
-    .hero-stats { flex-direction: row; flex-wrap: wrap; }
-    .timeline-item { grid-template-columns: 1fr; }
-    .timeline-date { text-align: left; padding: 16px 0 4px; }
-    .timeline-body { border-left: none; padding-left: 0; }
-    .timeline-body::before { display: none; }
-  }
-
-  /* Subtle page load fade */
-  @keyframes fadeUp {
-    from { opacity: 0; transform: translateY(16px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-  .hero { animation: fadeUp 0.5s ease both; }
-  section { animation: fadeUp 0.5s ease both; }
-  section:nth-child(2) { animation-delay: 0.05s; }
-  section:nth-child(3) { animation-delay: 0.1s; }
-  section:nth-child(4) { animation-delay: 0.15s; }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* Apply a saved light/dark choice before first paint; with no saved choice the OS setting decides. */
+  try { var t = localStorage.getItem("az-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 </head>
-<body>
-
-<nav>
-  <span class="nav-brand">A. Zakeri</span>
-  <div class="nav-links">
-    <a href="#news">News</a>
-    <a href="#research">Research</a>
-    <a href="#publications">Publications</a>
-    <a href="#experience">Experience</a>
-    <a href="#awards">Awards</a>
+<body data-page="home" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Abolfazl Zakeri<span>, D.Sc.</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="experience.html">Experience</a><a href="collaborations.html">Collaborations</a></nav>
+    <button class="toggle" type="button" id="themeBtn" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
   </div>
-</nav>
-
-<main>
-
-  <!-- HERO -->
-  <div class="hero">
+</header>
+<main id="main">
+<div class="wrap hero">
+  <aside class="card profile" aria-label="Profile">
+    <!-- PHOTO: save a square headshot as assets/profile.jpg (about 600x600 px). Until then the initials show. -->
+    <div class="photo"><span class="mono-init" aria-hidden="true">AZ</span><img id="photo" src="assets/profile.jpg" alt="Portrait of Abolfazl Zakeri" width="600" height="600"></div>
     <div>
-      <div class="hero-title">Postdoctoral Researcher · CWC, University of Oulu</div>
-      <h1 class="hero-name">Abolfazl Zakeri</h1>
-      <p class="hero-bio">
-        I design ML-driven algorithms for 6G wireless systems, with a focus on massive MIMO beamforming, 
-        integrated sensing and communications (ISAC), multimodal sensing-aided beam prediction, 
-        and age-of-information-aware resource management. 
-        My work sits at the intersection of signal processing, deep reinforcement learning, and next-generation radio access design.
-      </p>
-      <div class="hero-links">
-        <a class="hero-link" href="mailto:abolfazl.zakeri@oulu.fi">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          Email
-        </a>
-        <a class="hero-link" href="https://scholar.google.com/citations?user=h22LonMAAAAJ&hl=en" target="_blank">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 14l6.16-3.422a12.083 12.083 0 0 1 .665 6.479A11.952 11.952 0 0 1 12 20.055a11.952 11.952 0 0 1-6.824-2.998 12.078 12.078 0 0 1 .665-6.479L12 14z"/><path d="M12 14L2.5 8.5l9.5-5 9.5 5L12 14z"/></svg>
-          Google Scholar
-        </a>
-        <a class="hero-link" href="https://github.com/AZakeri94" target="_blank">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-          GitHub
-        </a>
-        <a class="hero-link" href="https://www.linkedin.com/in/abolfazlzakeri/" target="_blank">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          LinkedIn
-        </a>
-        <a class="hero-link" href="https://azakeri94.github.io/Zakeri_resume_PHYMAC_comeng_v1.pdf" target="_blank">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>
-          CV / Resume
-        </a>
-      </div>
+      <div class="aff">Postdoctoral Researcher, Centre for Wireless Communications, University of Oulu</div>
+      <div class="loc">Oulu, Finland</div>
     </div>
-    <div class="hero-stats">
-      <div class="stat-box">
-        <div class="stat-number">28+</div>
-        <div class="stat-label">IEEE Papers</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-number">6+</div>
-        <div class="stat-label">Years Research</div>
-      </div>
-      <div class="stat-box">
-        <div class="stat-number">ITU</div>
-        <div class="stat-label">Best Paper</div>
-      </div>
+    <ul class="links">
+      <li><a href="https://scholar.google.com/citations?user=h22LonMAAAAJ&amp;hl=en" rel="noopener"><span>Google Scholar</span><span>↗</span></a></li>
+      <li><a href="https://github.com/AZakeri94" rel="noopener"><span>GitHub</span><span>@AZakeri94</span></a></li>
+      <li><a href="https://www.linkedin.com/in/abolfazl-zakeri/" rel="noopener"><span>LinkedIn</span><span>↗</span></a></li>
+      <li><a href="https://orcid.org/0000-0001-6577-1568" rel="noopener"><span>ORCID</span><span>0000-0001-6577-1568</span></a></li>
+      <li><a href="mailto:abolfazl.zakeri@oulu.fi"><span>Email</span><span>↗</span></a></li>
+    </ul>
+    <div class="email">abolfazl.zakeri@oulu.fi</div>
+  </aside>
+  <div>
+    <h1>Abolfazl Zakeri</h1>
+    <p class="sub">Wireless communications researcher working on 6G and Wi-Fi sensing, ISAC, and efficient learning for the radio edge</p>
+    <div class="bio">
+      <p>I am a postdoctoral researcher at the Centre for Wireless Communications (CWC), University of Oulu, Finland. I work on physical- and MAC-layer design for 6G and next-generation Wi-Fi: integrated sensing and communication (ISAC), Wi-Fi CSI sensing, multimodal sensing-aided beam management with camera, LiDAR, radar and GPS data, and learning methods light enough to run at the radio node, such as data-free knowledge distillation, deep reinforcement learning and graph neural networks.</p>
+      <p>I received my D.Sc. in Communications Engineering from the University of Oulu in December 2024, with a thesis on information freshness optimization and semantic-aware status updating. Earlier, I led the RAN architecture work of a national 5G migration programme, mapping 3GPP and ETSI specifications to deployment plans. The resulting paper received the ITU Kaleidoscope 2020 Best Paper Award.</p>
+    </div>
+    <div class="stats" id="stats" aria-label="Publication summary">
+      <div><b>14</b><span>journal articles</span></div>
+      <div><b>17</b><span>conference papers</span></div>
+      <div><b>3</b><span>under review</span></div>
+      <div><b>2020</b><span>ITU Best Paper Award</span></div>
+    </div>
+    <div class="btns">
+      <a class="btn pri" href="publications.html">Publications</a>
+      <a class="btn" href="research.html">Research</a>
+      <a class="btn" href="experience.html">Experience and CV</a>
     </div>
   </div>
+</div>
 
-  <!-- NEWS -->
-  <section id="news">
-    <div class="section-header">
-      <span class="section-tag">News</span>
-      <div class="section-line"></div>
+<section class="beam" aria-labelledby="beamTitle">
+  <div class="wrap">
+    <div>
+      <h2 id="beamTitle">Steer the beam</h2>
+      <p>Array pattern of a 16-element uniform linear array with half-wavelength spacing. Move the pointer over the drawing, or use the slider, to steer the main lobe.</p>
+      <div class="readout" aria-live="polite">
+        <span>Steering angle</span><b id="ang">0°</b>
+        <span>Half-power beamwidth</span><b id="bw">6.4°</b>
+        <span>Array gain</span><b>12.0 dB</b>
+      </div>
+      <label for="steer">Steering angle</label>
+      <input type="range" id="steer" min="-60" max="60" step="1" value="0">
     </div>
-    <div class="news-list">
-      <div class="news-item">
-        <span class="news-date">Apr 2026</span>
-        <span class="news-text"><strong>[J12]</strong> "Real-time tracking in a pull-based status update system with unreliable command channel" accepted in <strong>IEEE Internet of Things Journal</strong>.</span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Apr 2026</span>
-        <span class="news-text"><strong>[C14, C15, C16]</strong> Three papers accepted / under review at <strong>IEEE ICC 2026</strong> and <strong>SPAWC 2026</strong> — on GNN-based beamforming, DRL-aided sensing, and dynamic ISAC.</span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Mar 2026</span>
-        <span class="news-text"><strong>[C12]</strong> Paper on deep reinforcement learning for dynamic sensing and communications accepted at <strong>IEEE ICASSP 2026</strong>.</span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Feb 2026</span>
-        <span class="news-text"><strong>[J15]</strong> "AoI-aware duty-cycle scheduling for batteryless light-based IoT networks" conditionally accepted in <strong>IEEE Internet of Things Journal</strong>.</span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Jan 2026</span>
-        <span class="news-text"><strong>[J13]</strong> "Data-free knowledge distillation for LiDAR-aided beam tracking in mmWave systems" conditionally accepted in <strong>IEEE Transactions on Vehicular Technology</strong>. <a href="https://arxiv.org/abs/2509.19092" target="_blank">[arXiv]</a></span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Nov 2025</span>
-        <span class="news-text"><strong>[J11]</strong> "Dynamic joint communications and sensing precoding design: A Lyapunov approach" published in <strong>IEEE Wireless Communications Letters</strong>, vol. 14, no. 11.</span>
-      </div>
-      <div class="news-item">
-        <span class="news-date">Jul 2025</span>
-        <span class="news-text"><strong>[J8]</strong> "Semantic-aware sampling and transmission in energy harvesting systems" published in <strong>IEEE Transactions on Communications</strong>, vol. 73, no. 7. <a href="https://arxiv.org/abs/2311.06522" target="_blank">[arXiv]</a></span>
-      </div>
-    </div>
-  </section>
+    <div class="beamfig"><canvas id="beamCanvas" aria-label="Antenna array radiation pattern" role="img"></canvas></div>
+  </div>
+</section>
 
-  <!-- RESEARCH INTERESTS -->
-  <section id="research">
-    <div class="section-header">
-      <span class="section-tag">Research Interests</span>
-      <div class="section-line"></div>
-    </div>
-    <div class="interests-grid">
-      <span class="interest-tag primary">Massive MIMO & Beamforming</span>
-      <span class="interest-tag primary">Integrated Sensing & Communications (ISAC)</span>
-      <span class="interest-tag primary">Multimodal Sensing-Aided Communications</span>
-      <span class="interest-tag primary">Deep Reinforcement Learning for 6G</span>
-      <span class="interest-tag primary">Knowledge Distillation for Wireless AI</span>
-      <span class="interest-tag">Age of Information (AoI)</span>
-      <span class="interest-tag">Semantic Communications</span>
-      <span class="interest-tag">PHY/MAC Layer Optimization</span>
-      <span class="interest-tag">Radio Resource Management</span>
-      <span class="interest-tag">mmWave & Sub-THz Systems</span>
-      <span class="interest-tag">Graph Neural Networks</span>
-      <span class="interest-tag">Goal-Oriented Communications</span>
-      <span class="interest-tag">POMDP Frameworks</span>
-      <span class="interest-tag">Convex Optimization</span>
-      <span class="interest-tag">3GPP Standards & 6G</span>
-    </div>
-  </section>
+<section class="band wrap" aria-labelledby="areasTitle">
+  <div class="sechead"><h2 id="areasTitle">Research areas</h2><a href="research.html">All research →</a></div>
+  <div class="grid4" id="tiles"></div>
+</section>
 
-  <!-- PUBLICATIONS -->
-  <section id="publications">
-    <div class="section-header">
-      <span class="section-tag">Publications</span>
-      <div class="section-line"></div>
-    </div>
-
-    <div class="pub-filter">
-      <button class="filter-btn active" onclick="filterPubs('all', this)">All (32)</button>
-      <button class="filter-btn" onclick="filterPubs('journal', this)">Journals (16)</button>
-      <button class="filter-btn" onclick="filterPubs('conference', this)">Conferences (16)</button>
-      <button class="filter-btn" onclick="filterPubs('beamforming', this)">Beamforming / ISAC</button>
-      <button class="filter-btn" onclick="filterPubs('aoi', this)">AoI / Semantic</button>
-    </div>
-
-    <div id="pub-container">
-
-      <div class="pub-group-label">Journal Articles</div>
-      <div class="pub-list">
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J16] · Under Preparation</div>
-          <div class="pub-title">On the Role of Information Freshness and Knowledge Distillation in Multimodal Sensing and Communication</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">To be submitted</div>
-        </div>
-
-        <div class="pub-item accepted" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J15] · Conditionally Accepted</div>
-          <div class="pub-title">AoI-Aware Duty-Cycle Scheduling for Batteryless Light-Based IoT Sensor Networks</div>
-          <div class="pub-authors">K. Botirov, <strong>A. Zakeri</strong>, H. Sallouha, M. Katz</div>
-          <div class="pub-venue">IEEE Internet of Things Journal, 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-accepted">Conditionally Accepted</span></div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J14] · Under Review</div>
-          <div class="pub-title">Remote Tracking with State-Dependent Sensing in Pull-Based Systems: A POMDP Framework</div>
-          <div class="pub-authors">T. Jiapei, <strong>A. Zakeri</strong>, M. Codreanu, D. Gundlegård</div>
-          <div class="pub-venue">IEEE Transactions on Communications, under review, Mar. 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-review">Under Review</span></div>
-        </div>
-
-        <div class="pub-item accepted" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J13] · Conditionally Accepted</div>
-          <div class="pub-title">Data-Free Knowledge Distillation for LiDAR-Aided Beam Tracking in mmWave Systems</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">IEEE Transactions on Vehicular Technology, conditionally accepted</div>
-          <div class="pub-links">
-            <a class="pub-link" href="https://arxiv.org/abs/2509.19092" target="_blank">arXiv</a>
-            <span class="pub-badge badge-accepted">Conditionally Accepted</span>
-          </div>
-        </div>
-
-        <div class="pub-item accepted" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J12] · Accepted</div>
-          <div class="pub-title">Real-Time Tracking in a Pull-Based Status Update System with Unreliable Command Channel</div>
-          <div class="pub-authors">S. S. Vilni, <strong>A. Zakeri</strong>, M. Moltafet, R. Wichman</div>
-          <div class="pub-venue">IEEE Internet of Things Journal, accepted Apr. 2026</div>
-          <div class="pub-links">
-            <a class="pub-link" href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.175825628.87416054" target="_blank">TechRxiv</a>
-            <span class="pub-badge badge-accepted">Accepted</span>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J11]</div>
-          <div class="pub-title">Dynamic Joint Communications and Sensing Precoding Design: A Lyapunov Approach</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">IEEE Wireless Communications Letters, vol. 14, no. 11, pp. 3779–3783, Nov. 2025</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J10]</div>
-          <div class="pub-title">Goal-Oriented Remote Tracking Through Correlated Observations in Pull-Based Communications</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE Communications Letters, vol. 29, no. 12, pp. 2805–2809, Dec. 2025</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J9]</div>
-          <div class="pub-title">Real-Time Tracking in a Status Update System with an Imperfect Feedback Channel</div>
-          <div class="pub-authors">S. S. Vilni, <strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE Transactions on Vehicular Technology, Early Access</div>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2407.06749" target="_blank">arXiv</a></div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J8]</div>
-          <div class="pub-title">Semantic-Aware Sampling and Transmission in Energy Harvesting Systems: A POMDP Approach</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE Transactions on Communications, vol. 73, no. 7, pp. 4898–4913, Jul. 2025</div>
-          <div class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2311.06522" target="_blank">arXiv</a></div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J7]</div>
-          <div class="pub-title">Minimizing the AoI in Resource-Constrained Multi-Source Relaying Systems: Dynamic and Learning-Based Scheduling</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Leinonen, M. Codreanu</div>
-          <div class="pub-venue">IEEE Transactions on Wireless Communications, vol. 23, no. 1, pp. 450–466, Jan. 2024</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="aoi">
-          <div class="pub-id">[J6]</div>
-          <div class="pub-title">Query-Age-Optimal Scheduling under Sampling and Transmission Constraints</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Leinonen, M. Codreanu</div>
-          <div class="pub-venue">IEEE Communications Letters, vol. 27, no. 4, pp. 1205–1209, Apr. 2023</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J5]</div>
-          <div class="pub-title">Robust Energy-Efficient Resource Management, SIC Ordering, and Beamforming Design for MC MISO-NOMA Enabled 6G</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, A. Khalili, M. R. Javan, N. Mokari, E. Jorswieck</div>
-          <div class="pub-venue">IEEE Transactions on Signal Processing, vol. 69, pp. 2481–2498, Mar. 2021</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J4]</div>
-          <div class="pub-title">Joint Radio Resource Allocation and SIC Ordering in NOMA-Based Networks using Submodularity and Matching Theory</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, N. Mokari</div>
-          <div class="pub-venue">IEEE Transactions on Vehicular Technology, vol. 68, no. 10, pp. 9761–9773, Oct. 2019</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J3]</div>
-          <div class="pub-title">Proactive and AoI-Aware Failure Recovery for Stateful NFV-Enabled Zero-Touch 6G Networks: Model-Free DRL Approach</div>
-          <div class="pub-authors">A. Shaghaghi, <strong>A. Zakeri</strong>, N. Mokari, M. R. Javan, M. Behdadfar, E. A. Jorswieck</div>
-          <div class="pub-venue">IEEE Transactions on Network and Service Management, vol. 19, no. 1, pp. 437–451, Mar. 2022</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J2]</div>
-          <div class="pub-title">Online Service Provisioning in NFV-Enabled Networks using Deep Reinforcement Learning</div>
-          <div class="pub-authors">A. Nouruzi, <strong>A. Zakeri</strong>, M. R. Javan, N. Mokari, R. Hussain, S. M. A. Kazmi</div>
-          <div class="pub-venue">IEEE Transactions on Network and Service Management, vol. 19, no. 3, pp. 3276–3289, Sept. 2022</div>
-        </div>
-
-        <div class="pub-item" data-type="journal" data-topic="beamforming">
-          <div class="pub-id">[J1]</div>
-          <div class="pub-title">Joint Radio Resource Allocation and Cooperative Caching in PD-NOMA-Based HetNets</div>
-          <div class="pub-authors">M. Moghimi, <strong>A. Zakeri</strong>, M. R. Javan, N. Mokari, D. W. K. Ng</div>
-          <div class="pub-venue">IEEE Transactions on Mobile Computing, vol. 21, no. 6, pp. 2029–2044, Jun. 2022</div>
-        </div>
-
-      </div>
-
-      <div class="pub-group-label" style="margin-top:32px;">Conference Papers</div>
-      <div class="pub-list">
-
-        <div class="pub-item" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C16] · Under Review (Invited)</div>
-          <div class="pub-title">Beamforming Design via GNN in mmWave Cell-Free Massive MIMO using Sub-6 GHz CSI</div>
-          <div class="pub-authors">S. Tavakolian, <strong>A. Zakeri</strong>, A. Alkhateeb, M. Juntti, N. T. Nguyen</div>
-          <div class="pub-venue">IEEE SPAWC 2026 (invited paper, under review)</div>
-          <div class="pub-links"><span class="pub-badge badge-invited">Invited</span><span class="pub-badge badge-review">Under Review</span></div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C15] · Under Review</div>
-          <div class="pub-title">Dynamic Multimodal Sensing-Aided Beam Prediction via Deep Reinforcement Learning</div>
-          <div class="pub-authors">M. Hassam, <strong>A. Zakeri</strong>, M. Ma, A. Alkhateeb, N. T. Nguyen</div>
-          <div class="pub-venue">IEEE SPAWC 2026 (under review)</div>
-          <div class="pub-links"><span class="pub-badge badge-review">Under Review</span></div>
-        </div>
-
-        <div class="pub-item accepted" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C14] · Accepted</div>
-          <div class="pub-title">Beamforming Design in Dynamic Metasurface Antenna-Assisted Multicarrier ISAC Systems</div>
-          <div class="pub-authors">A. Gharagezlou, <strong>A. Zakeri</strong>, M. Monemi, M. Rasti, S. Ali, M. Latva-aho</div>
-          <div class="pub-venue">IEEE ICC 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-accepted">Accepted</span></div>
-        </div>
-
-        <div class="pub-item accepted" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C13] · Accepted</div>
-          <div class="pub-title">AoI-Aware Machine Learning for Constrained Multimodal Sensing and Communications</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">IEEE ICC 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-accepted">Accepted</span></div>
-        </div>
-
-        <div class="pub-item accepted" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C12] · Accepted</div>
-          <div class="pub-title">Deep Reinforcement Learning for Dynamic Sensing and Communications</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">IEEE ICASSP 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-accepted">Accepted</span></div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C11]</div>
-          <div class="pub-title">Constrained Multimodal Sensing-Aided Communications: A Dynamic Beamforming Design</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, N. T. Nguyen, A. Alkhateeb, M. Juntti</div>
-          <div class="pub-venue">IEEE Globecom 2025</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C10] · Accepted</div>
-          <div class="pub-title">A POMDP Framework for Remote Tracking in Pull-Based Systems with Imperfect Sensing</div>
-          <div class="pub-authors">T. Jiapei, <strong>A. Zakeri</strong>, M. Codreanu, D. Gundlegård</div>
-          <div class="pub-venue">IEEE WCNC 2026</div>
-          <div class="pub-links"><span class="pub-badge badge-accepted">Accepted</span></div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C9]</div>
-          <div class="pub-title">Real-Time Tracking in Status Update Systems under Imperfect Feedback: A Deep R-Learning Approach</div>
-          <div class="pub-authors">S. S. Vilni, <strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE INFOCOM 2025, London, UK, May 2025</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C8]</div>
-          <div class="pub-title">Goal-Oriented Real-Time Tracking in a Status Update System under Imperfect Feedback</div>
-          <div class="pub-authors">S. S. Vilni, <strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">Annual Asilomar Conference on Signals, Systems and Computers, Pacific Grove, USA, Oct. 2024</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C7]</div>
-          <div class="pub-title">Goal-Oriented Remote Tracking of an Unobservable Multi-State Markov Source</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE WCNC 2024, Dubai, UAE, Apr. 2024</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C6]</div>
-          <div class="pub-title">Semantic-Aware Real-Time Tracking of a Markov Source under Sampling and Transmission Costs</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">Annual Asilomar Conference, CA, USA, Oct. 2023</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C5]</div>
-          <div class="pub-title">Optimal Semantic-Aware Sampling and Transmission in Energy Harvesting Systems through the AoII</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Codreanu</div>
-          <div class="pub-venue">IEEE Globecom Workshop, Kuala Lumpur, Malaysia, Dec. 2023</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C4]</div>
-          <div class="pub-title">Minimizing the AoI in Multi-Source Two-Hop Systems under an Average Resource Constraint</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Leinonen, M. Codreanu</div>
-          <div class="pub-venue">IEEE SPAWC 2022, Oulu, Finland, Jul. 2022</div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="aoi">
-          <div class="pub-id">[C3]</div>
-          <div class="pub-title">Minimizing AoI in Resource-Constrained Multi-Source Relaying Systems with Stochastic Arrivals</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong>, M. Moltafet, M. Leinonen, M. Codreanu</div>
-          <div class="pub-venue">IEEE GLOBECOM 2021, Madrid, Spain, Dec. 2021</div>
-        </div>
-
-        <div class="pub-item highlight" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C2] · Best Paper Award</div>
-          <div class="pub-title">Digital Transformation via 5G: Deployment Plans</div>
-          <div class="pub-authors"><strong>A. Zakeri</strong> et al.</div>
-          <div class="pub-venue">ITU Kaleidoscope 2020, Hanoi, Vietnam, Dec. 2020</div>
-          <div class="pub-links">
-            <a class="pub-link" href="https://pure.coventry.ac.uk/ws/portalfiles/portal/57683837/Post_Print.pdf" target="_blank">PDF</a>
-            <span class="pub-badge badge-award">🏆 Best Paper</span>
-          </div>
-        </div>
-
-        <div class="pub-item" data-type="conference" data-topic="beamforming">
-          <div class="pub-id">[C1]</div>
-          <div class="pub-title">Joint Resource and Admission Management for Slice-Enabled Networks</div>
-          <div class="pub-authors">S. Ebrahimi, <strong>A. Zakeri</strong>, B. Akbari, N. Mokari</div>
-          <div class="pub-venue">IEEE/IFIP NOMS 2020, Budapest, Hungary, Apr. 2020</div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="section-header">
-      <span class="section-tag">Experience & Education</span>
-      <div class="section-line"></div>
-    </div>
-    <div class="timeline">
-
-      <div class="timeline-item">
-        <div class="timeline-date">Jan 2025 – Present</div>
-        <div class="timeline-body">
-          <div class="timeline-role">Postdoctoral Researcher</div>
-          <div class="timeline-org">Centre for Wireless Communications (CWC), University of Oulu</div>
-          <div class="timeline-desc">
-            Project: <em>ML-Driven Multimodal Sensing for Advanced 6G MIMO Communications</em>
-            <ul>
-              <li>Developed dynamic beamforming algorithms for ISAC systems balancing sensing-communication trade-offs.</li>
-              <li>Compressed deep learning models via data-free knowledge distillation, achieving real-time beam tracking with 50% reduced computational footprint.</li>
-              <li>Built a DRL-based algorithm for joint sensing and beam prediction under resource constraints.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">Nov 2020 – Nov 2024</div>
-        <div class="timeline-body">
-          <div class="timeline-role">Doctor of Science, Communications Engineering</div>
-          <div class="timeline-org">University of Oulu</div>
-          <div class="timeline-desc">Thesis on AoI-aware resource management and semantic-aware scheduling in next-generation networks. Collaborated with University of Arizona and Linköping University.</div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">2018 – 2021</div>
-        <div class="timeline-body">
-          <div class="timeline-role">Lead Technical Researcher — 5G Migration & Standardization</div>
-          <div class="timeline-org">National Telecom Operator Project (Iran)</div>
-          <div class="timeline-desc">
-            Directed E2E 5G architecture analysis (SA/NSA), 3GPP/ETSI mapping, and RAN strategy definition. Covered functional splits (C-RAN/D-RAN), L1/L2 procedures, carrier aggregation, massive MIMO (SU/MU-MIMO, FD-MIMO, CoMP). Produced the ITU best-paper-awarded article on 5G migration pathways.
-          </div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">Sep 2017 – Sep 2019</div>
-        <div class="timeline-body">
-          <div class="timeline-role">Master of Science with Honors, Communications Engineering</div>
-          <div class="timeline-org">Tarbiat Modares University</div>
-        </div>
-      </div>
-
-      <div class="timeline-item">
-        <div class="timeline-date">Sep 2013 – Sep 2017</div>
-        <div class="timeline-body">
-          <div class="timeline-role">Bachelor of Science with Honors, Communications Engineering</div>
-          <div class="timeline-org">University of Tabriz</div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="section-header">
-      <span class="section-tag">Technical Skills</span>
-      <div class="section-line"></div>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-card-title">Languages</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">MATLAB</span>
-          <span class="skill-tag">C (basic)</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">Frameworks</div>
-        <div class="skill-tags">
-          <span class="skill-tag">PyTorch</span>
-          <span class="skill-tag">NumPy</span>
-          <span class="skill-tag">SciPy</span>
-          <span class="skill-tag">Matplotlib</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">Wireless Systems</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Massive MIMO</span>
-          <span class="skill-tag">Beamforming</span>
-          <span class="skill-tag">ISAC</span>
-          <span class="skill-tag">PHY/MAC</span>
-          <span class="skill-tag">RRM</span>
-          <span class="skill-tag">3GPP / NR</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">AI / Optimization</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Deep RL</span>
-          <span class="skill-tag">Graph Neural Nets</span>
-          <span class="skill-tag">Knowledge Distillation</span>
-          <span class="skill-tag">Convex Optimization</span>
-          <span class="skill-tag">Stochastic Control</span>
-          <span class="skill-tag">Deep Unfolding</span>
-          <span class="skill-tag">POMDP</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- AWARDS -->
-  <section id="awards">
-    <div class="section-header">
-      <span class="section-tag">Awards & Recognition</span>
-      <div class="section-line"></div>
-    </div>
-    <div class="awards-list">
-      <div class="award-item">
-        <div class="award-icon">🏆</div>
-        <div>
-          <div class="award-name">Best Paper Award — ITU Kaleidoscope</div>
-          <div class="award-detail">"Digital transformation via 5G: Deployment plans" — Ha Noi, Vietnam</div>
-        </div>
-        <div class="award-year">2020</div>
-      </div>
-      <div class="award-item">
-        <div class="award-icon">🎓</div>
-        <div>
-          <div class="award-name">HPY Research Foundation Award</div>
-          <div class="award-detail">University of Oulu</div>
-        </div>
-        <div class="award-year">2023</div>
-      </div>
-      <div class="award-item">
-        <div class="award-icon">✦</div>
-        <div>
-          <div class="award-name">Exemplary Reviewer</div>
-          <div class="award-detail">IEEE Transactions on Communications</div>
-        </div>
-        <div class="award-year">2023</div>
-      </div>
-    </div>
-  </section>
-
+<section class="band wrap grid2" style="padding-top:0">
+  <div>
+    <div class="sechead"><h2>Latest news</h2><a href="news.html">All news →</a></div>
+    <ul class="newslist" id="homeNews"></ul>
+  </div>
+  <div>
+    <div class="sechead"><h2>Selected publications</h2><a href="publications.html">Full list →</a></div>
+    <div id="homeSel"></div>
+  </div>
+</section>
 </main>
-
 <footer>
-  <div style="max-width:920px; margin:0 auto; padding: 0 32px;">
-    Abolfazl Zakeri · Centre for Wireless Communications, University of Oulu · Updated May 2026
+  <div class="wrap">
+    <span>© 2026 Abolfazl Zakeri. Centre for Wireless Communications, University of Oulu, Finland.</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
-<script>
-function filterPubs(type, btn) {
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-
-  const items = document.querySelectorAll('.pub-item');
-  items.forEach(item => {
-    const t = item.dataset.type;
-    const topic = item.dataset.topic;
-
-    if (type === 'all') {
-      item.style.display = '';
-    } else if (type === 'journal') {
-      item.style.display = t === 'journal' ? '' : 'none';
-    } else if (type === 'conference') {
-      item.style.display = t === 'conference' ? '' : 'none';
-    } else if (type === 'beamforming') {
-      item.style.display = topic === 'beamforming' ? '' : 'none';
-    } else if (type === 'aoi') {
-      item.style.display = topic === 'aoi' ? '' : 'none';
-    }
-  });
-
-  // Show/hide group labels based on visible items
-  document.querySelectorAll('.pub-group-label').forEach(label => {
-    const list = label.nextElementSibling;
-    const visibleInGroup = Array.from(list.querySelectorAll('.pub-item'))
-      .some(item => item.style.display !== 'none');
-    label.style.display = visibleInGroup ? '' : 'none';
-  });
-}
-</script>
-
+<script src="app.js"></script>
 </body>
 </html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experience · Abolfazl Zakeri</title>
+<meta name="description" content="Positions, education, awards and service of Abolfazl Zakeri.">
+<meta name="author" content="Abolfazl Zakeri">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* Apply a saved light/dark choice before first paint; with no saved choice the OS setting decides. */
+  try { var t = localStorage.getItem("az-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body data-page="experience" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Abolfazl Zakeri<span>, D.Sc.</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="news.html">News</a><a href="experience.html" aria-current="page">Experience</a><a href="collaborations.html">Collaborations</a></nav>
+    <button class="toggle" type="button" id="themeBtn" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="pagehead"><div class="wrap">
+  <div>
+    <h1>Experience</h1>
+    <p class="lead">Research positions, education, awards and academic service.</p>
+    <div class="btns"><a class="btn pri" id="cvBtn" href="assets/Zakeri_CV.pdf" hidden>Download CV (PDF)</a><a class="btn" href="publications.html">Publications</a></div>
+    <!-- CV: put your PDF at assets/Zakeri_CV.pdf and the download button appears automatically. -->
+  </div>
+  <div class="career" aria-label="Career timeline, 2013 to today">
+    <div class="crow"><span>Education</span><div class="ctrack" id="trackEdu"></div></div>
+    <div class="crow"><span>Research</span><div class="ctrack" id="trackWork"></div></div>
+    <div class="caxis" id="caxis"></div>
+  </div>
+</div></div>
+
+<section class="band wrap" aria-labelledby="posTitle">
+  <h2 id="posTitle" style="margin-bottom:8px">Positions</h2>
+  <article class="role">
+    <div class="when">Jan. 2025 – present</div>
+    <div>
+      <h3>Postdoctoral Researcher</h3>
+      <div class="org">Centre for Wireless Communications, University of Oulu, Finland · Project: Machine Learning-Driven Multimodal Sensing for Advanced 6G MIMO Communications</div>
+      <ul>
+        <li>Developed a resource-efficient Wi-Fi CSI sensing method that uses the age of CSI samples to decide which measurements are still useful, reducing the CSI that has to be collected and processed (IEEE ISAC 2026).</li>
+        <li>Building PyTorch models on CSI amplitude for human activity recognition, gait-based person identification and gesture recognition, using the NTU-Fi HAR, NTU-Fi HumanID and Widar 3.0 datasets (manuscript in preparation).</li>
+        <li>Working with Prof. Sumit Roy (University of Washington) on integrated Wi-Fi sensing and communications.</li>
+        <li>Designed a dynamic ISAC precoder using Lyapunov optimization that meets long-term sensing requirements while serving communication users (IEEE WCL 2025).</li>
+        <li>Developed deep reinforcement learning policies that select which sensor to activate (camera, LiDAR, radar, GPS) for beam prediction under a sensing budget, evaluated on the DeepSense 6G real-world dataset.</li>
+        <li>Reduced the memory and compute of a LiDAR-aided beam-tracking model by more than 50% while keeping over 95% of its accuracy, using data-free knowledge distillation (IEEE TVT, 2026).</li>
+        <li>Research carried out jointly with Prof. Ahmed Alkhateeb's group at Arizona State University.</li>
+      </ul>
+    </div>
+  </article>
+  <article class="role">
+    <div class="when">Nov. 2020 – Dec. 2024</div>
+    <div>
+      <h3>Doctoral Researcher</h3>
+      <div class="org">Centre for Wireless Communications, University of Oulu, Finland · 6G Flagship and AGING-MONET</div>
+      <ul>
+        <li>Thesis: <i>Information Freshness Optimization and Semantic-aware Status Updating</i>.</li>
+        <li>Designed scheduling policies for multi-source relaying networks with limited transmission resources, using dynamic programming and deep reinforcement learning (IEEE TWC 2024).</li>
+        <li>Developed POMDP-based sampling and transmission policies for real-time tracking over links with unreliable feedback, and for query-driven (pull-based) data collection (IEEE TCOM 2025).</li>
+        <li>Research visit to Linköping University, Sweden (Apr. – May 2023).</li>
+      </ul>
+    </div>
+  </article>
+  <article class="role">
+    <div class="when">2018 – 2021</div>
+    <div>
+      <h3>Lead Technical Researcher</h3>
+      <div class="org">5G Migration and Standardization Programme, national telecom operator project</div>
+      <ul>
+        <li>Led the RAN architecture work package: compared 5G SA and NSA options and mapped 3GPP and ETSI specifications to deployment plans.</li>
+        <li>Technical ownership of functional splits (C-RAN/D-RAN), L1/L2 procedures, carrier aggregation, EN-DC and 4G–5G interworking, and massive MIMO (SU/MU-MIMO, CoMP, FD-MIMO).</li>
+        <li>Authored the project's technical paper, which received the ITU Kaleidoscope 2020 Best Paper Award.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="band wrap grid2" style="padding-top:0">
+  <div class="card box">
+    <h2>Education</h2>
+    <ul class="facts">
+      <li><div><b>D.Sc. (Tech.), Communications Engineering</b><small>University of Oulu, Finland. Thesis: Information Freshness Optimization and Semantic-aware Status Updating. Opponent: Prof. Marios Kountouris.</small></div><span class="y">Dec. 2024</span></li>
+      <li><div><b>M.Sc. with Honors, Communications Engineering</b><small>Tarbiat Modares University, Tehran, Iran</small></div><span class="y">2017 – 2019</span></li>
+      <li><div><b>B.Sc. with Honors, Communications Engineering</b><small>University of Tabriz, Iran</small></div><span class="y">2013 – 2017</span></li>
+    </ul>
+  </div>
+  <div class="card box">
+    <h2>Awards and grants</h2>
+    <ul class="facts">
+      <li><div><b>Exemplary Reviewer</b><small>IEEE Transactions on Communications</small></div><span class="y">2023</span></li>
+      <li><div><b>Personal research grant</b><small>HPY Research Foundation (sole applicant)</small></div><span class="y">2023</span></li>
+      <li><div><b>Best Paper Award</b><small>ITU Kaleidoscope 2020, for "Digital transformation via 5G: Deployment plans"</small></div><span class="y">2020</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band wrap grid2" style="padding-top:0">
+  <div class="card box">
+    <h2>Academic service</h2>
+    <ul class="facts">
+      <li><div><b>Technical Program Committee</b><small>IEEE GLOBECOM 2026, IEEE VTC2026-Spring, IEEE VTC2027-Spring, ICCCN 2026</small></div><span class="y">2026</span></li>
+      <li><div><b>Session chair</b><small>IEEE ICASSP 2026; IEEE GLOBECOM 2025</small></div><span class="y">2025 – 2026</span></li>
+      <li><div><b>Reviewer</b><small>IEEE journals and conferences in communications and signal processing</small></div><span class="y">since 2020</span></li>
+      <li><div><b>IEEE Member</b><small>Institute of Electrical and Electronics Engineers</small></div><span class="y">since 2018</span></li>
+    </ul>
+  </div>
+  <div class="card box">
+    <h2>Supervision and mentoring</h2>
+    <ul class="facts">
+      <li><div><b>Master's thesis co-supervision</b><small>Multimodal sensing-aided beam prediction (completed 2025); a second thesis ongoing</small></div><span class="y"></span></li>
+      <li><div><b>Doctoral co-supervision</b><small>Linköping University: POMDP-based remote tracking</small></div><span class="y"></span></li>
+      <li><div><b>Technical advising of doctoral researchers</b><small>GNN beamforming for cell-free MIMO, deep unfolding for RIS, AoI-aware scheduling for batteryless IoT, real-time tracking</small></div><span class="y"></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band wrap grid2" style="padding-top:0">
+  <div class="card box">
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Wireless</dt><dd>MIMO and beamforming, ISAC, Wi-Fi CSI sensing, mmWave beam management, radio resource management, 5G NR RAN architecture</dd>
+      <dt>Methods</dt><dd>Convex optimization, Lyapunov optimization, MDPs, CMDPs and POMDPs, deep reinforcement learning, graph neural networks, deep unfolding, knowledge distillation</dd>
+      <dt>Tools</dt><dd>Python, PyTorch, NumPy, SciPy, Matplotlib, MATLAB; C (basic)</dd>
+    </dl>
+  </div>
+  <div class="card box">
+    <h2>Languages</h2>
+    <ul class="facts">
+      <li><div><b>English</b><small>Professional working proficiency</small></div><span class="y"></span></li>
+      <li><div><b>Farsi</b></div><span class="y"></span></li>
+      <li><div><b>Turkish</b></div><span class="y"></span></li>
+    </ul>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Abolfazl Zakeri. Centre for Wireless Communications, University of Oulu, Finland.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

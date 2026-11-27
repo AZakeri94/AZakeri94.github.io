@@ -1,0 +1,8 @@
+[
+  {"id":"oulu","short":"Oulu","name":"University of Oulu, Centre for Wireless Communications","place":"Oulu, Finland","x":0.56,"y":0.2,"home":true,"people":"Prof. Markku Juntti, Dr. Nhan Thanh Nguyen, Prof. Matti Latva-aho","theme":"Home institution. D.Sc. (2024) and current postdoctoral research on ISAC, multimodal beam management, Wi-Fi sensing and efficient learning.","match":["Juntti","Nguyen","Latva-aho","Katz"]},
+  {"id":"asu","short":"ASU","name":"Arizona State University","place":"Tempe, AZ, USA","x":0.15,"y":0.66,"people":"Prof. Ahmed Alkhateeb","theme":"Multimodal sensing-aided beam management, ISAC precoding and knowledge distillation, evaluated on the DeepSense 6G dataset.","match":["Alkhateeb"]},
+  {"id":"uw","short":"UW","name":"University of Washington","place":"Seattle, WA, USA","x":0.08,"y":0.3,"people":"Prof. Sumit Roy","theme":"Integrated Wi-Fi sensing and communications (ongoing).","match":[]},
+  {"id":"liu","short":"Linköping","name":"Linköping University","place":"Linköping, Sweden","x":0.43,"y":0.52,"people":"Assoc. Prof. Marian Codreanu","theme":"Age of information, semantic-aware and pull-based status updating, POMDP-based remote tracking. Research visit in 2023 and doctoral co-supervision.","match":["Codreanu"]},
+  {"id":"aalto","short":"Aalto","name":"Aalto University","place":"Espoo, Finland","x":0.7,"y":0.44,"people":"Prof. Risto Wichman","theme":"Real-time tracking in pull-based status update systems.","match":["Wichman"]},
+  {"id":"tmu","short":"TMU","name":"Tarbiat Modares University","place":"Tehran, Iran","x":0.9,"y":0.76,"people":"Dr. Nader Mokari","theme":"M.Sc. (2019) and early work on NOMA, caching, network slicing and NFV with deep reinforcement learning.","match":["Mokari"]}
+]

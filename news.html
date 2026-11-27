@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News · Abolfazl Zakeri</title>
+<meta name="description" content="News and milestones from Abolfazl Zakeri.">
+<meta name="author" content="Abolfazl Zakeri">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>
+  /* Apply a saved light/dark choice before first paint; with no saved choice the OS setting decides. */
+  try { var t = localStorage.getItem("az-theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body data-page="news" id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">Abolfazl Zakeri<span>, D.Sc.</span></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a href="news.html" aria-current="page">News</a><a href="experience.html">Experience</a><a href="collaborations.html">Collaborations</a></nav>
+    <button class="toggle" type="button" id="themeBtn" aria-label="Switch to dark mode">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/></svg>
+    </button>
+  </div>
+</header>
+<main id="main">
+<div class="pagehead"><div class="wrap">
+  <div>
+    <h1>News</h1>
+    <p class="lead">Papers, talks, service and milestones, newest first.</p>
+  </div>
+  <div>
+    <div class="yearbars" id="newsBars" aria-label="Milestones per year"></div>
+    <div class="legend"><span>Milestones per year. Select a year to jump to it.</span></div>
+  </div>
+</div></div>
+<section class="band wrap" id="newsTimeline" aria-label="News timeline"></section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Abolfazl Zakeri. Centre for Wireless Communications, University of Oulu, Finland.</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

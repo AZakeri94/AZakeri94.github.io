@@ -1,0 +1,128 @@
+[
+ {
+  "date": "2026-11",
+  "tag": "Paper",
+  "text": "Presenting \"Resource-efficient Wi-Fi CSI sensing via exploiting the age of samples\" at IEEE ISAC 2026.",
+  "ref": "C17"
+ },
+ {
+  "date": "2026-10",
+  "tag": "Paper",
+  "text": "AoI-aware duty-cycle scheduling for batteryless light-based IoT sensor networks published in IEEE Internet of Things Journal, vol. 13.",
+  "ref": "J13"
+ },
+ {
+  "date": "2026-10",
+  "tag": "Paper",
+  "text": "Data-free knowledge distillation for LiDAR-aided beam tracking published in IEEE Transactions on Vehicular Technology, vol. 75. Code is on GitHub.",
+  "ref": "J14"
+ },
+ {
+  "date": "2026-09",
+  "tag": "Paper",
+  "text": "Two papers at IEEE SPAWC 2026 in Athens: DRL-based multimodal beam prediction, and GNN beamforming for cell-free massive MIMO.",
+  "ref": "C16"
+ },
+ {
+  "date": "2026-08",
+  "tag": "Submitted",
+  "text": "Submitted \"Freshness-aware constrained sensing-aided beam prediction with knowledge distillation\" to IEEE Transactions on Communications.",
+  "ref": "U3"
+ },
+ {
+  "date": "2026-07",
+  "tag": "Paper",
+  "text": "Paper on real-time tracking in pull-based systems with an unreliable command channel published in IEEE Internet of Things Journal, vol. 13.",
+  "ref": "J12"
+ },
+ {
+  "date": "2026-05",
+  "tag": "Service",
+  "text": "Session chair at IEEE ICASSP 2026 in Barcelona, where we presented deep reinforcement learning for dynamic sensing and communications.",
+  "ref": "C13"
+ },
+ {
+  "date": "2026-05",
+  "tag": "Paper",
+  "text": "Presented AoI-aware learning for constrained multimodal sensing-aided communications at IEEE ICC 2026 in Glasgow; a second ICC paper covers DMA-assisted ISAC beamforming.",
+  "ref": "C14"
+ },
+ {
+  "date": "2026",
+  "tag": "Paper",
+  "text": "Remote tracking with imperfect sensing in pull-based systems (POMDP framework) at IEEE WCNC 2026.",
+  "ref": "C11"
+ },
+ {
+  "date": "2026",
+  "tag": "Service",
+  "text": "Technical Program Committee member for IEEE GLOBECOM 2026, IEEE VTC2026-Spring, IEEE VTC2027-Spring and ICCCN 2026."
+ },
+ {
+  "date": "2025-12",
+  "tag": "Paper",
+  "text": "Goal-oriented remote tracking through correlated observations published in IEEE Communications Letters.",
+  "ref": "J10"
+ },
+ {
+  "date": "2025-12",
+  "tag": "Service",
+  "text": "Session chair at IEEE GLOBECOM 2025, where we presented constrained multimodal sensing-aided beamforming.",
+  "ref": "C10"
+ },
+ {
+  "date": "2025-11",
+  "tag": "Paper",
+  "text": "Lyapunov-based dynamic ISAC precoding published in IEEE Wireless Communications Letters.",
+  "ref": "J11"
+ },
+ {
+  "date": "2025-10",
+  "tag": "Supervision",
+  "text": "Co-supervised master's thesis on multimodal sensing-aided beam prediction completed."
+ },
+ {
+  "date": "2025-07",
+  "tag": "Paper",
+  "text": "Semantic-aware sampling and transmission (POMDP approach) published in IEEE Transactions on Communications.",
+  "ref": "J8"
+ },
+ {
+  "date": "2025-05",
+  "tag": "Paper",
+  "text": "Deep R-learning for real-time tracking under imperfect feedback presented at IEEE INFOCOM 2025, London.",
+  "ref": "C9"
+ },
+ {
+  "date": "2025-01",
+  "tag": "Position",
+  "text": "Started as Postdoctoral Researcher at the Centre for Wireless Communications, University of Oulu."
+ },
+ {
+  "date": "2024-12",
+  "tag": "Degree",
+  "text": "Defended my D.Sc. thesis, \"Information Freshness Optimization and Semantic-aware Status Updating\". Opponent: Prof. Marios Kountouris.",
+  "ref": "D1"
+ },
+ {
+  "date": "2023-04",
+  "tag": "Visit",
+  "text": "Research visit to Linköping University, Sweden (Apr. to May 2023)."
+ },
+ {
+  "date": "2023",
+  "tag": "Award",
+  "text": "Named Exemplary Reviewer of IEEE Transactions on Communications."
+ },
+ {
+  "date": "2023",
+  "tag": "Grant",
+  "text": "Received a personal research grant from the HPY Research Foundation."
+ },
+ {
+  "date": "2020-12",
+  "tag": "Award",
+  "text": "Best Paper Award at ITU Kaleidoscope 2020 for \"Digital transformation via 5G: Deployment plans\".",
+  "ref": "C2"
+ }
+]

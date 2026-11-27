@@ -1,0 +1,113 @@
+{
+  "pillars": [
+    {
+      "id": "isac",
+      "title": "Wi-Fi sensing and ISAC",
+      "figure": "csi",
+      "summary": "Using the same radio signals for communication and sensing. I study how much channel state information a sensing task really needs, how to keep that overhead small next to data traffic, and how to design precoders that meet long-term sensing requirements while serving users.",
+      "points": [
+        "Age-of-samples CSI selection for resource-efficient Wi-Fi sensing (IEEE ISAC 2026)",
+        "CSI-based activity, gesture and person recognition on NTU-Fi HAR, NTU-Fi HumanID and Widar 3.0 (in preparation)",
+        "Lyapunov-based dynamic ISAC precoding with long-term sensing guarantees (IEEE WCL 2025)",
+        "Integrated Wi-Fi sensing and communications with Prof. Sumit Roy, University of Washington"
+      ],
+      "keywords": [
+        "Wi-Fi CSI",
+        "IEEE 802.11bf",
+        "ISAC precoding",
+        "Lyapunov optimization"
+      ]
+    },
+    {
+      "id": "multimodal",
+      "title": "Sensing-aided beam management",
+      "figure": "fusion",
+      "summary": "Camera, LiDAR, radar and GPS data can point to the best mmWave beam before the channel is measured. My work decides which sensor to use and when, under sensing and compute budgets, and is evaluated on the real-world DeepSense 6G dataset with Prof. Ahmed Alkhateeb's group at Arizona State University.",
+      "points": [
+        "Constrained, dynamic beamforming with multimodal sensing (IEEE GLOBECOM 2025)",
+        "DRL policies for sensor selection and beam prediction (IEEE ICASSP 2026, IEEE SPAWC 2026)",
+        "AoI-aware learning for constrained multimodal sensing-aided communications (IEEE ICC 2026)"
+      ],
+      "keywords": [
+        "mmWave",
+        "beam prediction",
+        "DeepSense 6G",
+        "deep reinforcement learning"
+      ]
+    },
+    {
+      "id": "learning",
+      "title": "Efficient learning for the radio edge",
+      "figure": "distill",
+      "summary": "Models that run in real time at the radio node. Data-free knowledge distillation cut the memory and compute of a LiDAR-aided beam tracker by more than 50% while keeping over 95% of its accuracy. Related work uses graph neural networks for cell-free beamforming and deep unfolding for RIS.",
+      "points": [
+        "Data-free knowledge distillation for beam tracking (IEEE TVT 2026)",
+        "GNN beamforming for mmWave cell-free massive MIMO from sub-6 GHz CSI (IEEE SPAWC 2026)",
+        "Freshness-aware sensing-aided beam prediction with knowledge distillation (under review, IEEE TCOM)"
+      ],
+      "keywords": [
+        "knowledge distillation",
+        "GNN",
+        "deep unfolding",
+        "PyTorch"
+      ]
+    },
+    {
+      "id": "aoi",
+      "title": "Information freshness and stochastic control",
+      "figure": "aoi",
+      "summary": "The topic of my doctorate: deciding when to sample, sense and transmit so that a receiver's view of a remote process stays fresh and useful, under energy and bandwidth limits. Tools include constrained MDPs, POMDPs, Lyapunov optimization and deep reinforcement learning.",
+      "points": [
+        "Semantic-aware sampling and transmission for real-time tracking (IEEE TCOM 2025)",
+        "AoI-optimal scheduling in resource-constrained relaying networks (IEEE TWC 2024)",
+        "Pull-based and query-driven status updating (IEEE COMML 2023, 2025; IEEE IoTJ 2026)"
+      ],
+      "keywords": [
+        "Age of Information",
+        "POMDP",
+        "CMDP",
+        "scheduling"
+      ]
+    }
+  ],
+  "earlier": {
+    "id": "networks",
+    "title": "Earlier work: radio resource management and 5G networks",
+    "summary": "Before my doctorate I worked on NOMA resource allocation and beamforming, cooperative caching, network slicing and NFV, and led the RAN architecture work of a national 5G migration programme. The resulting paper on 5G deployment plans received the ITU Kaleidoscope 2020 Best Paper Award."
+  },
+  "projects": [
+    {
+      "name": "Machine Learning-Driven Multimodal Sensing for Advanced 6G MIMO Communications",
+      "org": "Centre for Wireless Communications, University of Oulu",
+      "years": "2025 to present",
+      "role": "Postdoctoral researcher",
+      "text": "Multimodal sensing for beam management, ISAC precoding, Wi-Fi CSI sensing and efficient learning. Joint work with Prof. Ahmed Alkhateeb's group at Arizona State University."
+    },
+    {
+      "name": "6G Flagship and AGING-MONET",
+      "org": "University of Oulu",
+      "years": "2020 to 2024",
+      "role": "Doctoral researcher",
+      "text": "Age of information, semantic-aware status updating and learning-based scheduling. AGING-MONET was led by Assoc. Prof. Marian Codreanu."
+    },
+    {
+      "name": "5G Migration and Standardization Programme",
+      "org": "National telecom operator project",
+      "years": "2018 to 2021",
+      "role": "Lead technical researcher",
+      "text": "RAN architecture work package: 5G SA and NSA options, functional splits, L1/L2 procedures, carrier aggregation and EN-DC, massive MIMO, mapped from 3GPP and ETSI specifications to deployment plans."
+    }
+  ],
+  "code": [
+    {
+      "name": "DF-KD-for-LiDAR-aided-Beam-Tracking",
+      "url": "https://github.com/AZakeri94/DF-KD-for-LiDAR-aided-Beam-Tracking",
+      "text": "Data-free knowledge distillation for LiDAR-aided mmWave beam tracking (PyTorch)."
+    },
+    {
+      "name": "DQN_ML_Dynamic_Sensing-Communication",
+      "url": "https://github.com/AZakeri94/DQN_ML_Dynamic_Sensing-Communication",
+      "text": "Deep Q-learning for dynamic sensing and beam prediction under resource constraints."
+    }
+  ]
+}
