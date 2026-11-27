@@ -38,7 +38,7 @@
     },
     {
       "id": "learning",
-      "title": "Efficient learning for the radio edge",
+      "title": "Lightweight ML for the radio edge",
       "figure": "distill",
       "summary": "Models that run in real time at the radio node. Data-free knowledge distillation cut the memory and compute of a LiDAR-aided beam tracker by more than 50% while keeping over 95% of its accuracy. Related work uses graph neural networks for cell-free beamforming and deep unfolding for RIS.",
       "points": [
