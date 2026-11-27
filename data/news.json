@@ -7,6 +7,12 @@
  },
  {
   "date": "2026-10",
+  "tag": "Preprint",
+  "text": "New preprint with Prof. Sumit Roy: \"Temporal vs spectral resolution in CSI reporting for Wi-Fi ISAC\".",
+  "ref": "P1"
+ },
+ {
+  "date": "2026-10",
   "tag": "Paper",
   "text": "AoI-aware duty-cycle scheduling for batteryless light-based IoT sensor networks published in IEEE Internet of Things Journal, vol. 13.",
   "ref": "J13"

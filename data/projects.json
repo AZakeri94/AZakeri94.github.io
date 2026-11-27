@@ -4,18 +4,19 @@
       "id": "isac",
       "title": "Wi-Fi sensing and ISAC",
       "figure": "csi",
-      "summary": "Using the same radio signals for communication and sensing. I study how much channel state information a sensing task really needs, how to keep that overhead small next to data traffic, and how to design precoders that meet long-term sensing requirements while serving users.",
+      "summary": "Using the same radio signals for communication and sensing. I study how much channel state information (CSI) a Wi-Fi sensing task really needs, how often and in how much detail stations should report it under IEEE 802.11bf, how to keep that overhead small next to data traffic, and how to design precoders that meet long-term sensing requirements while serving users.",
       "points": [
+        "Temporal vs spectral resolution in CSI reporting for Wi-Fi ISAC, with Prof. Sumit Roy (University of Washington): periodic mean-CSI reporting reaches 96–98% of full-CSI accuracy at no more than 7.7% of the feedback cost (arXiv 2026)",
         "Age-of-samples CSI selection for resource-efficient Wi-Fi sensing (IEEE ISAC 2026)",
         "CSI-based activity, gesture and person recognition on NTU-Fi HAR, NTU-Fi HumanID and Widar 3.0 (in preparation)",
-        "Lyapunov-based dynamic ISAC precoding with long-term sensing guarantees (IEEE WCL 2025)",
-        "Joint research on Wi-Fi ISAC with Prof. Sumit Roy, University of Washington (since Apr. 2026)"
+        "Lyapunov-based dynamic ISAC precoding with long-term sensing guarantees (IEEE WCL 2025)"
       ],
       "keywords": [
         "Wi-Fi CSI",
         "IEEE 802.11bf",
-        "ISAC precoding",
-        "Lyapunov optimization"
+        "CSI feedback",
+        "human activity recognition",
+        "ISAC precoding"
       ]
     },
     {

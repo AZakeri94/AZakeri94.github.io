@@ -44,7 +44,7 @@ const TOPICS = [
   ["all", "All topics"], ["isac", "ISAC and Wi-Fi sensing"], ["multimodal", "Sensing-aided beam management"],
   ["learning", "Efficient learning and beamforming"], ["aoi", "Information freshness"], ["networks", "RRM and networks"]
 ];
-const TYPES = [["all", "All types"], ["journal", "Journal"], ["conference", "Conference"], ["review", "Under review"], ["thesis", "Thesis"]];
+const TYPES = [["all", "All types"], ["journal", "Journal"], ["conference", "Conference"], ["review", "Under review"], ["preprint", "Preprint"], ["thesis", "Thesis"]];
 
 const csiCurve = () => {
   let d = "";
@@ -118,10 +118,11 @@ const bibtex = p => {
   const authors = p.authors.replace(/ et al\.$/, " and others").replace(/,? and /g, ", ").split(", ").join(" and ");
   const surname = (p.authors.split(",")[0].trim().split(" ").pop() || "x").replace(/\W/g, "").toLowerCase();
   const word = (p.title.match(/[A-Za-z]{4,}/) || ["paper"])[0].toLowerCase();
-  const kind = p.type === "conference" ? "inproceedings" : p.type === "thesis" ? "phdthesis" : "article";
+  const kind = p.type === "conference" ? "inproceedings" : p.type === "thesis" ? "phdthesis" : p.type === "preprint" ? "misc" : "article";
   const f = [["author", authors], ["title", `{${p.title}}`]];
   if (kind === "inproceedings") f.push(["booktitle", `Proc. ${p.venue}`]);
   else if (kind === "phdthesis") f.push(["school", "University of Oulu"], ["series", "Acta Universitatis Ouluensis C"]);
+  else if (kind === "misc") f.push(["howpublished", p.details.split(",")[0]]);
   else f.push(["journal", p.venue]);
   if (p.volume) f.push(["volume", p.volume]);
   if (p.number) f.push(["number", p.number]);
@@ -133,6 +134,7 @@ const bibtex = p => {
   return `@${kind}{${surname}${p.year}${word},\n${f.map(([k, v]) => `  ${k.padEnd(9)} = {${v}}`).join(",\n")}\n}`;
 };
 const isPublished = p => p.type === "journal" || p.type === "conference";
+const isPending = p => p.type === "review" || p.type === "preprint";
 
 const fail = (el, what) => { if (el) el.innerHTML = `<p class="empty">Could not load ${what}. If you opened this file directly, serve the folder over HTTP instead (see the comment at the top of app.js).</p>`; };
 
@@ -143,7 +145,7 @@ if (page === "home") {
     $("#stats").innerHTML = [[n("journal"), "journal articles"], [n("conference"), "conference papers"], [5, "researchers co-advised"], ["2020", "ITU Best Paper Award"]]
       .map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
     $("#tiles").innerHTML = proj.pillars.map(p => `<a class="card tile" href="research.html#${esc(p.id)}">${FIG[p.figure]()}<h3>${esc(p.title)}</h3><p>${esc(p.summary.split(". ")[0])}.</p></a>`).join("");
-    $("#homeNews").innerHTML = news.slice(0, 5).map(x => `<li><time>${esc(fmtDate(x.date))}</time><div><span class="tag ${x.tag === "Paper" ? "paper" : x.tag === "Award" ? "award" : ""}">${esc(x.tag)}</span>${esc(x.text)}</div></li>`).join("");
+    $("#homeNews").innerHTML = news.slice(0, 5).map(x => `<li><time>${esc(fmtDate(x.date))}</time><div><span class="tag ${x.tag === "Paper" || x.tag === "Preprint" ? "paper" : x.tag === "Award" ? "award" : ""}">${esc(x.tag)}</span>${esc(x.text)}</div></li>`).join("");
     $("#homeSel").className = "sel"; $("#homeSel").innerHTML = pubs.filter(p => p.featured).map(p => pubHTML(p, true)).join("");
   }).catch(() => fail($("#tiles"), "content"));
   beam();
@@ -181,7 +183,7 @@ if (page === "publications") {
     const h = location.hash.slice(1);
     if (TOPICS.some(([id]) => id === h)) st.topic = h;
     const j = pubs.filter(p => p.type === "journal").length, c = pubs.filter(p => p.type === "conference").length, r = pubs.filter(p => p.type === "review").length;
-    $("#pubLead").textContent = `${j} journal articles, ${c} conference papers, ${r} manuscripts under review and my doctoral thesis. ${pubs.filter(isOpen).length} have a free full text on OuluREPO or arXiv. Each entry has its links, code where available, and BibTeX.`;
+    $("#pubLead").textContent = `${j} journal articles, ${c} conference papers, ${r} manuscripts under review, ${pubs.filter(p => p.type === "preprint").length} preprint and my doctoral thesis. ${pubs.filter(isOpen).length} have a free full text on OuluREPO or arXiv. Each entry has its links, code where available, and BibTeX.`;
 
     const pub = pubs.filter(isPublished), ys = pub.map(p => p.year);
     const years = []; for (let y = Math.min(...ys); y <= Math.max(...ys); y++) years.push(y);
@@ -212,10 +214,11 @@ if (page === "publications") {
         (!st.open || isOpen(p)) && (!st.q || `${p.title} ${p.authors} ${p.venue} ${p.short} ${p.id}`.toLowerCase().includes(st.q)));
       $("#count").textContent = `Showing ${list.length} of ${pubs.length}`;
       const groups = [];
-      const rev = list.filter(p => p.type === "review");
+      const pre = list.filter(p => p.type === "preprint"), rev = list.filter(p => p.type === "review");
+      if (pre.length) groups.push(["Preprints", pre]);
       if (rev.length) groups.push(["Under review", rev]);
-      [...new Set(list.filter(p => p.type !== "review").map(p => p.year))].sort((a, b) => b - a)
-        .forEach(y => groups.push([y, list.filter(p => p.type !== "review" && p.year === y).sort(order)]));
+      [...new Set(list.filter(p => !isPending(p)).map(p => p.year))].sort((a, b) => b - a)
+        .forEach(y => groups.push([y, list.filter(p => !isPending(p) && p.year === y).sort(order)]));
       $("#pubList").innerHTML = groups.length ? groups.map(([g, ps]) => `<h2 class="pubyear">${esc(g)}</h2>${ps.map(p => pubHTML(p)).join("")}`).join("")
         : `<p class="empty">No publications match these filters.</p>`;
     }
@@ -258,7 +261,7 @@ if (page === "news") {
     }).join("");
     $("#newsTimeline").innerHTML = years.map(y => `
       <div class="yeargroup" id="y${y}"><div class="yearlabel">${y}</div>
-        <ul class="tl">${news.filter(x => x.date.startsWith(y)).map(x => `<li><time>${x.date.length > 4 ? esc(fmtDate(x.date)) : esc(y)}</time><span class="tag ${x.tag === "Paper" ? "paper" : x.tag === "Award" ? "award" : ""}">${esc(x.tag)}</span>${esc(x.text)}${x.ref ? ` <a href="publications.html#${domId(x.ref)}">${esc(x.ref)} →</a>` : ""}</li>`).join("")}</ul>
+        <ul class="tl">${news.filter(x => x.date.startsWith(y)).map(x => `<li><time>${x.date.length > 4 ? esc(fmtDate(x.date)) : esc(y)}</time><span class="tag ${x.tag === "Paper" || x.tag === "Preprint" ? "paper" : x.tag === "Award" ? "award" : ""}">${esc(x.tag)}</span>${esc(x.text)}${x.ref ? ` <a href="publications.html#${domId(x.ref)}">${esc(x.ref)} →</a>` : ""}</li>`).join("")}</ul>
       </div>`).join("");
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }).catch(() => fail($("#newsTimeline"), "news"));

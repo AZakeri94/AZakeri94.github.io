@@ -37,8 +37,10 @@
   "x": 0.08,
   "y": 0.3,
   "people": "Prof. Sumit Roy",
-  "theme": "Joint research on Wi-Fi ISAC since Apr. 2026.",
-  "match": []
+  "theme": "Joint research on Wi-Fi ISAC since Apr. 2026: CSI reporting and feedback overhead for Wi-Fi sensing under IEEE 802.11bf.",
+  "match": [
+   "S. Roy"
+  ]
  },
  {
   "id": "liu",
