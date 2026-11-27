@@ -9,7 +9,7 @@
         "Age-of-samples CSI selection for resource-efficient Wi-Fi sensing (IEEE ISAC 2026)",
         "CSI-based activity, gesture and person recognition on NTU-Fi HAR, NTU-Fi HumanID and Widar 3.0 (in preparation)",
         "Lyapunov-based dynamic ISAC precoding with long-term sensing guarantees (IEEE WCL 2025)",
-        "Integrated Wi-Fi sensing and communications with Prof. Sumit Roy, University of Washington"
+        "Joint research on Wi-Fi ISAC with Prof. Sumit Roy, University of Washington (since Apr. 2026)"
       ],
       "keywords": [
         "Wi-Fi CSI",
@@ -77,25 +77,32 @@
   },
   "projects": [
     {
-      "name": "Machine Learning-Driven Multimodal Sensing for Advanced 6G MIMO Communications",
-      "org": "Centre for Wireless Communications, University of Oulu",
-      "years": "2025 to present",
+      "name": "DYNAMICS: Distributed Multi-Modal Sensing Aided Large-Scale MIMO",
+      "org": "Research Council of Finland project at CWC, University of Oulu; PI Asst. Prof. Nhan Thanh Nguyen",
+      "years": "2025 to 2027",
       "role": "Postdoctoral researcher",
-      "text": "Multimodal sensing for beam management, ISAC precoding, Wi-Fi CSI sensing and efficient learning. Joint work with Prof. Ahmed Alkhateeb's group at Arizona State University."
+      "text": "Multimodal sensing for beam management, ISAC precoding, Wi-Fi CSI sensing and efficient learning. I contributed preliminary results and the work plan to the application, and lead the joint work with Arizona State University."
     },
     {
-      "name": "6G Flagship and AGING-MONET",
+      "name": "AGING-MONET and 6G Flagship",
       "org": "University of Oulu",
       "years": "2020 to 2024",
       "role": "Doctoral researcher",
       "text": "Age of information, semantic-aware status updating and learning-based scheduling. AGING-MONET was led by Assoc. Prof. Marian Codreanu."
     },
     {
-      "name": "5G Migration and Standardization Programme",
-      "org": "National telecom operator project",
-      "years": "2018 to 2021",
-      "role": "Lead technical researcher",
-      "text": "RAN architecture work package: 5G SA and NSA options, functional splits, L1/L2 procedures, carrier aggregation and EN-DC, massive MIMO, mapped from 3GPP and ETSI specifications to deployment plans."
+      "name": "5G migration project for MCI",
+      "org": "Mobile Telecommunication Company of Iran",
+      "years": "2018 to 2020",
+      "role": "Researcher, RAN architecture work package lead",
+      "text": "3GPP and ETSI specifications on radio access network architectures and technologies, and 4G-to-5G migration strategies: SA and NSA options, functional splits, L1/L2 procedures, carrier aggregation, EN-DC and massive MIMO."
+    },
+    {
+      "name": "INSF–DFG bilateral research project",
+      "org": "Tarbiat Modares University, Tehran",
+      "years": "2018 to 2020",
+      "role": "Researcher",
+      "text": "Iranian–German bilateral project funded by the Iran National Science Foundation and the German Research Foundation, with work on resource allocation, NOMA and NFV."
     }
   ],
   "code": [
@@ -108,6 +115,11 @@
       "name": "DQN_ML_Dynamic_Sensing-Communication",
       "url": "https://github.com/AZakeri94/DQN_ML_Dynamic_Sensing-Communication",
       "text": "Deep Q-learning for dynamic sensing and beam prediction under resource constraints."
+    },
+    {
+      "name": "goal-oriented-correlated-observation",
+      "url": "https://github.com/AZakeri94/goal-oriented-correlated-observation",
+      "text": "Goal-oriented remote tracking through correlated observations in pull-based communications."
     }
   ]
 }

@@ -140,7 +140,7 @@ const fail = (el, what) => { if (el) el.innerHTML = `<p class="empty">Could not 
 if (page === "home") {
   Promise.all([load("publications"), load("news"), load("projects")]).then(([pubs, news, proj]) => {
     const n = t => pubs.filter(p => p.type === t).length;
-    $("#stats").innerHTML = [[n("journal"), "journal articles"], [n("conference"), "conference papers"], [n("review"), "under review"], ["2020", "ITU Best Paper Award"]]
+    $("#stats").innerHTML = [[n("journal"), "journal articles"], [n("conference"), "conference papers"], [5, "researchers co-advised"], ["2020", "ITU Best Paper Award"]]
       .map(([b, s]) => `<div><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join("");
     $("#tiles").innerHTML = proj.pillars.map(p => `<a class="card tile" href="research.html#${esc(p.id)}">${FIG[p.figure]()}<h3>${esc(p.title)}</h3><p>${esc(p.summary.split(". ")[0])}.</p></a>`).join("");
     $("#homeNews").innerHTML = news.slice(0, 5).map(x => `<li><time>${esc(fmtDate(x.date))}</time><div><span class="tag ${x.tag === "Paper" ? "paper" : x.tag === "Award" ? "award" : ""}">${esc(x.tag)}</span>${esc(x.text)}</div></li>`).join("");
@@ -168,7 +168,7 @@ if (page === "research") {
       </article>`).join("");
     $("#earlyTitle").textContent = proj.earlier.title;
     $("#earlyText").textContent = proj.earlier.summary;
-    $("#projList").innerHTML = proj.projects.map(p => `<div class="card proj"><div class="yrs">${esc(p.years)}</div><h3>${esc(p.name)}</h3><div class="org">${esc(p.org)} · ${esc(p.role)}</div><p style="margin:0;font-size:15px">${esc(p.text)}</p></div>`).join("");
+    $("#projList").className = "grid2"; $("#projList").style.gap = "16px"; $("#projList").innerHTML = proj.projects.map(p => `<div class="card proj"><div class="yrs">${esc(p.years)}</div><h3>${esc(p.name)}</h3><div class="org">${esc(p.org)} · ${esc(p.role)}</div><p style="margin:0;font-size:15px">${esc(p.text)}</p></div>`).join("");
     $("#codeList").innerHTML = proj.code.map(c => `<a class="card tile" href="${esc(c.url)}" rel="noopener"><span class="mono" style="color:var(--primary);overflow-wrap:anywhere">AZakeri94/${esc(c.name)}</span><p>${esc(c.text)}</p></a>`).join("");
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }).catch(() => fail($("#pillars"), "research areas"));
@@ -269,7 +269,7 @@ if (page === "experience") {
   const Y0 = 2013, Y1 = 2027, pos = y => ((y - Y0) / (Y1 - Y0) * 100).toFixed(2) + "%";
   const bar = (a, b, t, alt) => `<div class="cbar${alt ? " alt" : ""}" style="left:${pos(a)};width:calc(${pos(b)} - ${pos(a)})" title="${t}"><em>${t}</em></div>`;
   $("#trackEdu").innerHTML = bar(2013.67, 2017.67, "B.Sc.") + bar(2017.67, 2019.67, "M.Sc.") + bar(2020.84, 2024.96, "D.Sc., Oulu");
-  $("#trackWork").innerHTML = bar(2018, 2021, "5G RAN", true) + bar(2025, 2026.92, "Postdoc", true);
+  $("#trackWork").innerHTML = bar(2018, 2020.8, "Tehran", true) + bar(2025, 2026.92, "Postdoc", true);
   const fitLabels = () => document.querySelectorAll(".cbar").forEach(b => {
     b.classList.remove("out");
     const prev = b.previousElementSibling, room = b.offsetLeft - (prev ? prev.offsetLeft + prev.offsetWidth : 0);

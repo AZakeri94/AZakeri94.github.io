@@ -48,6 +48,11 @@
   "ref": "C14"
  },
  {
+  "date": "2026-04",
+  "tag": "Collaboration",
+  "text": "Started joint research on Wi-Fi ISAC with Prof. Sumit Roy, University of Washington."
+ },
+ {
   "date": "2026",
   "tag": "Paper",
   "text": "Remote tracking with imperfect sensing in pull-based systems (POMDP framework) at IEEE WCNC 2026.",
@@ -56,7 +61,12 @@
  {
   "date": "2026",
   "tag": "Service",
-  "text": "Technical Program Committee member for IEEE GLOBECOM 2026, IEEE VTC2026-Spring, IEEE VTC2027-Spring and ICCCN 2026."
+  "text": "Technical Program Committee member for IEEE ICC 2027 (ISAC Symposium), IEEE VTC2027-Spring, IEEE GLOBECOM 2026, IEEE VTC2026-Spring and ICCCN 2026."
+ },
+ {
+  "date": "2026",
+  "tag": "Supervision",
+  "text": "Co-supervised master's thesis on dynamic sensing modality assignment in dense wireless networks completed."
  },
  {
   "date": "2025-12",
@@ -77,11 +87,6 @@
   "ref": "J11"
  },
  {
-  "date": "2025-10",
-  "tag": "Supervision",
-  "text": "Co-supervised master's thesis on multimodal sensing-aided beam prediction completed."
- },
- {
   "date": "2025-07",
   "tag": "Paper",
   "text": "Semantic-aware sampling and transmission (POMDP approach) published in IEEE Transactions on Communications.",
@@ -99,25 +104,35 @@
   "text": "Started as Postdoctoral Researcher at the Centre for Wireless Communications, University of Oulu."
  },
  {
+  "date": "2025",
+  "tag": "Supervision",
+  "text": "Co-supervised master's thesis on goal-oriented remote tracking with satellite communication completed."
+ },
+ {
   "date": "2024-12",
   "tag": "Degree",
   "text": "Defended my D.Sc. thesis, \"Information Freshness Optimization and Semantic-aware Status Updating\". Opponent: Prof. Marios Kountouris.",
   "ref": "D1"
  },
  {
+  "date": "2024",
+  "tag": "Talk",
+  "text": "Invited talk at the SNOW 2024 workshop, Lapland, Finland: \"From compressive sensing and sparse recovery to the age of information\"."
+ },
+ {
   "date": "2023-04",
   "tag": "Visit",
-  "text": "Research visit to Linköping University, Sweden (Apr. to May 2023)."
+  "text": "Visiting scholar at Linköping University, Norrköping, Sweden (Apr. to May 2023)."
+ },
+ {
+  "date": "2023-04",
+  "tag": "Grant",
+  "text": "Received a personal research grant from the HPY Research Foundation."
  },
  {
   "date": "2023",
   "tag": "Award",
   "text": "Named Exemplary Reviewer of IEEE Transactions on Communications."
- },
- {
-  "date": "2023",
-  "tag": "Grant",
-  "text": "Received a personal research grant from the HPY Research Foundation."
  },
  {
   "date": "2020-12",
